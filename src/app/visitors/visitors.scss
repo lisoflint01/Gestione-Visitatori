@@ -1,0 +1,19 @@
+//table {
+// 
+//}
+
+table, th {
+    border-collapse: collapse;
+    border: 2px solid #000000;
+    border-radius: 20px;
+}
+
+td {
+    border: 1px solid black;
+}
+
+th:nth-child(1) { width: 20vw; } // Nome
+th:nth-child(2) { width: 20vw; } // Azienda
+th:nth-child(3) { width: 30vw; } // Motivo
+th:nth-child(4) { width: 20vw; } // Referente
+th:nth-child(5) { width: 10vw; } // Ingresso

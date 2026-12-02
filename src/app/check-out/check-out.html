@@ -1,0 +1,27 @@
+<form (ngSubmit)="saveExit()">
+    <div id="box">
+        <h1>LOGOUT</h1>
+        <div class="input" id="input">
+            <div class="labelInput">
+                <div>
+                    <label for="nameVisitatore">Nome</label>
+                </div>
+                <div>
+                    <input id="nameVisitatore" name="name" type="text" [(ngModel)]="guest.name" required />
+                </div>
+            </div>
+
+            <div class="labelInput">
+                <div>
+                    <label for="pinVisitatore">Pin</label>
+                </div>
+                <div>
+                    <input id="pinVisitatore" name="pin" type="number" [(ngModel)]="guest.pin" required/>
+                </div>
+            </div>
+        </div>
+        <div id="button">
+            <button type="submit">USCITA</button>
+        </div>
+    </div>
+</form>

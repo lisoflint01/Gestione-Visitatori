@@ -1,0 +1,9 @@
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'app-visitors',
+  imports: [],
+  templateUrl: './visitors.html',
+  styleUrl: './visitors.scss',
+})
+export class Visitors {}

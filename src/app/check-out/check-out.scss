@@ -1,0 +1,39 @@
+button, input {
+  border: 2px solid black;
+  border-radius: 20px;
+  cursor: pointer;
+  align-items: center;
+}
+
+button {
+  background-color: #C81E1E;
+  font-weight: 900;
+  font-size: 1.5vw;
+  width: 25%;
+}
+
+#button {
+  margin-bottom: 5%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-items: center;
+}
+
+input {
+  color: black;
+  font-weight: 500;
+  font-size: 2vw;
+  height: 4%;
+  width: 75%;
+}
+
+.labelInput {
+  margin-bottom: 5%;
+}
+
+label {
+  color: black;
+  font-weight: 600;
+  font-size: 1.5vw;
+}

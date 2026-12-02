@@ -1,0 +1,45 @@
+<form (ngSubmit)="saveEntry()">
+    <div id="box">
+        <h1>REGISTRAZIONE</h1>
+        <div class="input" id="input">
+            <div class="labelInput">
+                <div>
+                    <label for="nameVisitatore">Nome</label>
+                </div>
+                <div>
+                    <input id="nameVisitatore" name="name" type="text" [(ngModel)]="guest.name" required />
+                </div>
+            </div>
+
+            <div class="labelInput">
+                <div>
+                    <label for="companyVisitatore">Azienda</label>
+                </div>
+                <div>
+                    <input id="companyVisitatore" name="company" type="text" [(ngModel)]="guest.company" placeholder="campo facoltativo"/>
+                </div>
+            </div>
+
+            <div class="labelInput">
+                <div>
+                    <label for="hostVisitatore">Persona Referente</label>
+                </div>
+                <div>
+                    <input id="hostVisitatore" name="host" type="text" [(ngModel)]="guest.host" required />
+                </div>
+            </div>
+
+            <div class="labelInput">
+                <div>
+                    <label for="reasonVisitatore">Motivo Incontro</label>
+                </div>
+                <div>
+                    <input id="reasonVisitatore" name="reason" type="text" [(ngModel)]="guest.reason" placeholder="Breve descrizione" required />
+                </div>
+            </div>
+        </div>
+        <div id="button">
+            <button type="submit">INGRESSO</button>
+        </div>
+    </div>
+</form>
