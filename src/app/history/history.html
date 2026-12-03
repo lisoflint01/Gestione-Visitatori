@@ -1,0 +1,97 @@
+<h1>STORICO VISITATORI</h1>
+
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <tr>
+        <th>Nome</th>
+        <th>Azienda</th>
+        <th>Motivo Incontro</th>
+        <th>Referente</th>
+        <th>Data</th>
+        <th>Ora Ingresso</th>
+        <th>Ora Uscita</th>
+      </tr>
+    </thead>
+    <tbody>
+      <td>{{guest.name}}</td>
+      <td>{{guest.company}}</td>
+      <td>{{guest.reason}}</td>
+      <td>{{guest.host}}</td>
+      <td>{{guest.date}}</td>
+      <td>{{guest.entryTime}}</td>
+      <td>{{guest.exitTime}}</td>
+    </tbody>
+  </table>
+</div>
+
+<form (ngSubmit)="filterVisitors()">
+  <div class="input" id="input">
+      <div class="labelInput">
+        <div>
+          <label for="nameVisitatore">Nome</label>
+        </div>
+        <div>
+          <input id="nameVisitatore" name="name" type="text" [(ngModel)]="guest.name"/>
+        </div>
+      </div>
+
+      <div class="labelInput">
+        <div>
+          <label for="companyVisitatore">Azienda</label>
+        </div>
+        <div>
+          <input id="companyVisitatore" name="company" type="text" [(ngModel)]="guest.company"/>
+        </div>
+      </div>
+
+      <div class="labelInput">
+        <div>
+          <label for="reasonVisitatore">Motivo Incontro</label>
+        </div>
+        <div>
+          <input id="reasonVisitatore" name="reason" type="text" [(ngModel)]="guest.reason"/>
+        </div>
+      </div>
+
+      <div class="labelInput">
+        <div>
+          <label for="hostVisitatore">Persona referente</label>
+        </div>
+        <div>
+          <input id="hostVisitatore" name="host" type="text" [(ngModel)]="guest.host"/>
+        </div>
+      </div>
+
+      <div class="labelInput">
+        <div>
+          <label for="dateVisitatore">Data</label>
+        </div>
+        <div>
+          <input id="dateVisitatore" name="date" type="text" [(ngModel)]="guest.date"/>
+        </div>
+      </div>
+
+      <div class="labelInput">
+        <div>
+          <label for="entryTimeVisitatore">Ora Entrata</label>
+        </div>
+        <div>
+          <input id="entryTimeVisitatore" name="date" type="text" [(ngModel)]="guest.entryTime"/>
+        </div>
+      </div>
+
+      <div class="labelInput">
+        <div>
+          <label for="exitTimeVisitatore">Ora Uscita</label>
+        </div>
+        <div>
+          <input id="exitTimeVisitatore" name="date" type="text" [(ngModel)]="guest.exitTime"/>
+        </div>
+      </div>
+
+      </div>
+      <div id="button">
+          <button type="submit">CERCA</button>
+      </div>
+</form>

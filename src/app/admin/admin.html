@@ -1,0 +1,33 @@
+<h1>VISITATORI PRESENTI</h1>
+
+<div class="table-wrapper">
+  <table>
+    <thead>
+      <thead>
+        <tr>
+          <th rowspan="2">Nome</th>
+          <th rowspan="2">Azienda</th>
+          <th rowspan="2">Motivo Incontro</th>
+          <th rowspan="2">Referente</th>
+          <th rowspan="2">Ora Ingresso</th>
+          <th colspan="2" class="manage-header">Gestione visitatori</th>
+        </tr>
+        <tr>
+          <th class="sub-header">Modifica</th>
+          <th class="sub-header">Uscita</th>
+        </tr>
+      </thead>
+    </thead>
+    <tbody>
+      <tr>
+        <td>{{guest.name}}</td>
+        <td>{{guest.company}}</td>
+        <td>{{guest.reason}}</td>
+        <td>{{guest.host}}</td>
+        <td>{{guest.entryTime}}</td>
+        <td class="manage-header">Modifica</td>
+        <td class="manage-header">Fai logout</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

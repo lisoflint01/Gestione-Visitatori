@@ -6,4 +6,15 @@ import { Component } from '@angular/core';
   templateUrl: './visitors.html',
   styleUrl: './visitors.scss',
 })
-export class Visitors {}
+export class Visitors {
+  guest = {
+    name: 'lisandro',
+    company: 'component',
+    reason:'volevo contrattare per un contratto che mi interessava',
+    host: 'giorgia',
+    date: '02/12/2026',
+    entryTime: '10:45',
+    exitTime: '10:45'
+  }
+}
+
