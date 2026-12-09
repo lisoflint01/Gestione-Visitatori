@@ -17,4 +17,3 @@ export class Visitors {
     exitTime: '10:45'
   }
 }
-

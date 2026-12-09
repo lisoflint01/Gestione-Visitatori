@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-home',
@@ -6,4 +7,14 @@ import { Component } from '@angular/core';
   templateUrl: './home.html',
   styleUrl: './home.scss',
 })
-export class Home {}
+export class Home {
+  constructor(private router: Router) {}
+
+  goToCheckIn(): void {
+    this.router.navigate(['/check-in']);
+  }
+
+  goToCheckOut(): void {
+    this.router.navigate(['/check-out']);
+  }
+}

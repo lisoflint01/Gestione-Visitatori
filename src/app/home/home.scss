@@ -3,24 +3,27 @@ button {
   border-radius: 20px;
   cursor: pointer;
   align-items: center;
-  width: 75%;
+  width: 45%;
+  background-color: f6f6f6;
 }
+
 
 .button {
   display: flex;
   justify-content: center;
   align-items: center;
+
 }
   
 
 #in {
-  color: #C81E1E;
+  color: #000000;
   font-weight: 900;
-  font-size: 10vw;
+  font-size: 4vw;
 }
 
 #out {
-  color: #2C2EEB;
+  color: #000000;
   font-weight: 900;
-  font-size: 10vw;
+  font-size: 4vw;
 }
