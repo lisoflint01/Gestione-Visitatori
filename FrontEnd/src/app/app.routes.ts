@@ -1,10 +1,10 @@
 import { Routes } from '@angular/router';
-import { Home } from './home/home';
-import { CheckIn } from './check-in/check-in';
-import { CheckOut } from './check-out/check-out';
-import { Visitors } from './visitors/visitors';
-import { History } from './history/history';
-import { Admin } from './admin/admin';
+import { Home } from './features/home/home';
+import { CheckIn } from './features/check-in/check-in';
+import { CheckOut } from './features/check-out/check-out';
+import { Visitors } from './features/visitors/visitors';
+import { History } from './features/history/history';
+import { Admin } from './features/admin/admin';
 
 
 
