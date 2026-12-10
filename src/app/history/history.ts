@@ -17,6 +17,16 @@ export class History {
     entryTime: '10:45',
     exitTime: '10:45'
   }
+
+  searchGuest = {
+    name: '',
+    company: '',
+    reason:'',
+    host: '',
+    date: '',
+    entryTime: '',
+    exitTime: ''
+  }
   
   filterVisitors() {
     console.log(this.guest)

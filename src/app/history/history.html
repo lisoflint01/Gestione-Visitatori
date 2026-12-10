@@ -32,7 +32,7 @@
           <label for="nameVisitatore">Nome</label>
         </div>
         <div>
-          <input id="nameVisitatore" name="name" type="text" [(ngModel)]="guest.name"/>
+          <input id="nameVisitatore" name="name" type="text" [(ngModel)]="searchGuest.name"/>
         </div>
       </div>
 
@@ -41,7 +41,7 @@
           <label for="companyVisitatore">Azienda</label>
         </div>
         <div>
-          <input id="companyVisitatore" name="company" type="text" [(ngModel)]="guest.company"/>
+          <input id="companyVisitatore" name="company" type="text" [(ngModel)]="searchGuest.company"/>
         </div>
       </div>
 
@@ -50,7 +50,7 @@
           <label for="reasonVisitatore">Motivo Incontro</label>
         </div>
         <div>
-          <input id="reasonVisitatore" name="reason" type="text" [(ngModel)]="guest.reason"/>
+          <input id="reasonVisitatore" name="reason" type="text" [(ngModel)]="searchGuest.reason"/>
         </div>
       </div>
 
@@ -59,7 +59,7 @@
           <label for="hostVisitatore">Persona referente</label>
         </div>
         <div>
-          <input id="hostVisitatore" name="host" type="text" [(ngModel)]="guest.host"/>
+          <input id="hostVisitatore" name="host" type="text" [(ngModel)]="searchGuest.host"/>
         </div>
       </div>
 
@@ -68,7 +68,7 @@
           <label for="dateVisitatore">Data</label>
         </div>
         <div>
-          <input id="dateVisitatore" name="date" type="text" [(ngModel)]="guest.date"/>
+          <input id="dateVisitatore" name="date" type="text" [(ngModel)]="searchGuest.date"/>
         </div>
       </div>
 
@@ -77,7 +77,7 @@
           <label for="entryTimeVisitatore">Ora Entrata</label>
         </div>
         <div>
-          <input id="entryTimeVisitatore" name="date" type="text" [(ngModel)]="guest.entryTime"/>
+          <input id="entryTimeVisitatore" name="date" type="text" [(ngModel)]="searchGuest.entryTime"/>
         </div>
       </div>
 
@@ -86,12 +86,12 @@
           <label for="exitTimeVisitatore">Ora Uscita</label>
         </div>
         <div>
-          <input id="exitTimeVisitatore" name="date" type="text" [(ngModel)]="guest.exitTime"/>
+          <input id="exitTimeVisitatore" name="date" type="text" [(ngModel)]="searchGuest.exitTime"/>
         </div>
       </div>
 
       </div>
       <div id="button">
-          <button >CERCA</button>
+          <button>CERCA</button>
       </div>
 </form>
