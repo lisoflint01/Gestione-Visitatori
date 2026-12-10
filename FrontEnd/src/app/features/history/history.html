@@ -14,19 +14,22 @@
       </tr>
     </thead>
     <tbody>
-      <td>{{guest.name}}</td>
-      <td>{{guest.company}}</td>
-      <td>{{guest.reason}}</td>
-      <td>{{guest.host}}</td>
-      <td>{{guest.date}}</td>
-      <td>{{guest.entryTime}}</td>
-      <td>{{guest.exitTime}}</td>
+      <tr>
+        <td>{{guest.name}}</td>
+        <td>{{guest.company}}</td>
+        <td>{{guest.reason}}</td>
+        <td>{{guest.host}}</td>
+        <td>{{guest.date}}</td>
+        <td>{{guest.entryTime}}</td>
+        <td>{{guest.exitTime}}</td>
+      </tr>
     </tbody>
   </table>
 </div>
 
 <form (ngSubmit)="filterVisitors()">
-  <div class="input" id="input">
+  <div class="input">  
+      
       <div class="labelInput">
         <div>
           <label for="nameVisitatore">Nome</label>
@@ -90,8 +93,8 @@
         </div>
       </div>
 
-      </div>
-      <div id="button">
-          <button>CERCA</button>
-      </div>
+    </div>
+    <div id="button">
+      <button>CERCA</button>
+    </div>
 </form>
