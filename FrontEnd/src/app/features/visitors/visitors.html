@@ -12,13 +12,15 @@
       </tr>
     </thead>
     <tbody>
-      <tr>
-        <td>{{guest.name}}</td>
-        <td>{{guest.company}}</td>
-        <td>{{guest.reason}}</td>
-        <td>{{guest.host}}</td>
-        <td>{{guest.entryTime}}</td>
-      </tr>
+      @for (guest of guests; track $index) {
+        <tr>
+          <td>{{guest.name}}</td>
+          <td>{{guest.company}}</td>
+          <td>{{guest.reason}}</td>
+          <td>{{guest.host}}</td>
+          <td>{{guest.entryTime}}</td>
+        </tr>
+      }
     </tbody>
   </table>
 </div>
